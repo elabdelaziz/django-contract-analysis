@@ -1,0 +1,57 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "close": "Close"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "documents": "Documents",
+    "help": "Help Center",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register"
+  },
+  "auth": {
+    "email": "Email Address",
+    "password": "Password",
+    "login_button": "Sign In",
+    "register_button": "Create Account",
+    "login_title": "Welcome Back",
+    "register_title": "Create an Account"
+  },
+  "dashboard": {
+    "total_docs": "Total Documents",
+    "high_risk": "High Risk Items",
+    "medium_risk": "Medium Risk Items",
+    "low_risk": "Low Risk Items",
+    "recent_activity": "Recent Activity",
+    "risk_trend": "Risk Trend (7 Days)",
+    "risk_distribution": "Risk Distribution"
+  },
+  "documents": {
+    "upload": "Upload Document",
+    "drag_drop": "Drag & drop PDF here, or click to select",
+    "filename": "Filename",
+    "status": "Status",
+    "date": "Uploaded At",
+    "actions": "Actions",
+    "chat": "Chat with Document",
+    "view_analysis": "View Analysis"
+  },
+  "analysis": {
+    "overall_score": "Overall Risk Score",
+    "summary": "Risk Summary",
+    "high_risks": "High Risk Issues",
+    "medium_risks": "Medium Risk Issues",
+    "low_risks": "Low Risk Issues",
+    "page": "Page"
+  },
+  "chat": {
+    "placeholder": "Ask a question about this document...",
+    "send": "Send",
+    "sources": "Sources:"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "common": {
+    "loading": "جاري التحميل...",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "close": "إغلاق"
+  },
+  "nav": {
+    "dashboard": "لوحة القيادة",
+    "documents": "المستندات",
+    "help": "مركز المساعدة",
+    "logout": "تسجيل خروج",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب"
+  },
+  "auth": {
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "login_button": "تسجيل الدخول",
+    "register_button": "إنشاء حساب",
+    "login_title": "مرحباً بعودتك",
+    "register_title": "إنشاء حساب جديد"
+  },
+  "dashboard": {
+    "total_docs": "إجمالي المستندات",
+    "high_risk": "عناصر عالية المخاطر",
+    "medium_risk": "عناصر متوسطة المخاطر",
+    "low_risk": "عناصر منخفضة المخاطر",
+    "recent_activity": "النشاط الأخير",
+    "risk_trend": "اتجاه المخاطر (7 أيام)",
+    "risk_distribution": "توزيع المخاطر"
+  },
+  "documents": {
+    "upload": "رفع مستند",
+    "drag_drop": "اسحب وأفلت ملف PDF هنا، أو انقر للاختيار",
+    "filename": "اسم الملف",
+    "status": "الحالة",
+    "date": "تاريخ الرفع",
+    "actions": "الإجراءات",
+    "chat": "محادثة مع المستند",
+    "view_analysis": "عرض التحليل"
+  },
+  "analysis": {
+    "overall_score": "النتيجة الإجمالية للمخاطر",
+    "summary": "ملخص المخاطر",
+    "high_risks": "قضايا عالية المخاطر",
+    "medium_risks": "قضايا متوسطة المخاطر",
+    "low_risks": "قضايا منخفضة المخاطر",
+    "page": "صفحة"
+  },
+  "chat": {
+    "placeholder": "اسأل سؤالاً حول هذا المستند...",
+    "send": "إرسال",
+    "sources": "المصادر:"
+  }
+}
